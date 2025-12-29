@@ -40,7 +40,8 @@ function Top() {
   }, []);
 
   const handleDownloadCV = () => {
-    window.open("http://localhost:3000/api/cv/download", "_blank");
+    const apiUrl = import.meta.env.VITE_API_URL;
+    window.open(`${apiUrl}/cv/download`, "_blank");
   };
   
   return (
